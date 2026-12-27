@@ -7,7 +7,11 @@ A Zombies mode for **BLACK**, on top of the native PC port.
 ## Before you start
 
 - Windows 10 or 11 and a graphics card with Direct3D 9.
-- **Your own copy of BLACK for the original Xbox (NTSC-U, the American version)**, with its files extracted to a folder. No game files are included here, and the mod does not run without them.
+- **Your own copy of BLACK for the original Xbox (American or European version)**, with its files extracted to a folder. No game files are included here, and the mod does not run without them.
+
+## Which version of BLACK?
+
+Both the American (NTSC-U) and the European (PAL) releases for the original Xbox work. **The American one is recommended**, because it is the most tested. PAL support is new: if you find a problem, please report it and say you use the PAL version. On PAL the mod is always in English.
 
 ## How to download and install
 
@@ -53,6 +57,14 @@ C:\BLACK\
 3. The first start takes a few seconds longer: the mod makes its files from your copy of the game (about 80 MB). Your `game` folder is only read, never changed.
 4. In the main menu choose **ZOMBIES**, then **CEMETERY**.
 
+## Updates
+
+You download the mod only once. Each time you open it, it checks GitHub for a newer version, downloads only what changed and opens with the new maps and options. Your settings and saves are kept. Without internet, the game opens as it is.
+
+**If you have v0.1.0, download the mod once more:** that version could not update itself yet. Extract the new `zombies` folder over the old one.
+
+To turn updates off, open `black.ini` in the `zombies` folder and set `auto_update = 0`.
+
 ## If something goes wrong
 
 - **It says the game's files were not found:** check that `game` and `zombies` are side by side, and that `default.xbe` is directly inside `game`, not in another folder within it.
@@ -75,7 +87,11 @@ Modo Zombies para o **BLACK**, rodando no port nativo de PC.
 ## Antes de começar
 
 - Windows 10 ou 11 e placa de vídeo com Direct3D 9.
-- **Sua própria cópia do BLACK de Xbox original (NTSC-U, a versão americana)**, com os arquivos extraídos em uma pasta. Nenhum arquivo do jogo vem aqui, e o mod não funciona sem eles.
+- **Sua própria cópia do BLACK de Xbox original (versão americana ou europeia)**, com os arquivos extraídos em uma pasta. Nenhum arquivo do jogo vem aqui, e o mod não funciona sem eles.
+
+## Qual versão do BLACK?
+
+Funciona com a americana (NTSC-U) e a europeia (PAL) de Xbox original. **A americana é a recomendada**, por ser a mais testada. O suporte à europeia é novo: se achar um problema, avise e diga que usa a versão PAL. Na europeia, o mod fica sempre em inglês.
 
 ## Como baixar e instalar
 
@@ -120,6 +136,14 @@ C:\BLACK\
 2. O Windows pode mostrar um aviso azul, porque o programa não tem assinatura digital. Para abrir, clique em **Mais informações** e depois em **Executar assim mesmo**.
 3. A primeira abertura demora alguns segundos a mais: o mod cria os arquivos dele a partir da sua cópia do jogo (cerca de 80 MB). A pasta `game` só é lida, nunca alterada.
 4. No menu principal, escolha **ZOMBIES** e depois **CEMETERY**.
+
+## Atualizações
+
+Você baixa o mod uma vez só. Sempre que você abre, ele procura uma versão nova no GitHub, baixa apenas o que mudou e abre já com os mapas e opções novos. Suas configurações e seus saves continuam. Sem internet, o jogo abre como está.
+
+**Se você tem a v0.1.0, baixe o mod mais uma vez:** aquela versão ainda não sabia se atualizar. Extraia a pasta `zombies` nova por cima da antiga.
+
+Para desligar as atualizações, abra o `black.ini` na pasta `zombies` e deixe `auto_update = 0`.
 
 ## Se algo der errado
 
