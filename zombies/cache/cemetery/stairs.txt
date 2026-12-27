@@ -1,0 +1,21 @@
+# stairs of the basement (mission 5): the 4 corners of the floor of the stairs, x y z: base left, base right, top right, top left (markups #9..#12)
+-26.81 -0.26 -164.20
+-25.40 -0.26 -163.65
+-24.34 1.17 -165.57
+-25.62 1.21 -166.34
+1.54
+# p x y z: the way up the stairs (from the user's rescue route of the basement), the soldiers are carried along it up and down
+p -26.16 -0.26 -163.60
+p -25.88 -0.20 -164.05
+p -25.64 0.10 -164.43
+p -25.41 0.40 -164.81
+p -25.17 0.69 -165.20
+p -24.93 0.99 -165.58
+p -24.70 1.29 -165.97
+p -24.46 1.54 -166.35
+p -24.42 1.54 -166.93
+p -24.10 1.54 -167.39
+p -23.76 1.54 -167.83
+p -23.41 1.54 -168.27
+# b x1 z1 x2 z2: the basement room (the only place under the ground floor where soldiers may be; the stairs are inside it)
+b -29.0 -166.8 -21.8 -159.8
