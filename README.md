@@ -61,8 +61,6 @@ C:\BLACK\
 
 You download the mod only once. Each time you open it, it checks GitHub for a newer version, downloads only what changed and opens with the new maps and options. Your settings and saves are kept. Without internet, the game opens as it is.
 
-**If you have v0.1.0, download the mod once more:** that version could not update itself yet. Extract the new `zombies` folder over the old one.
-
 To turn updates off, open `black.ini` in the `zombies` folder and set `auto_update = 0`.
 
 ## If something goes wrong
@@ -140,8 +138,6 @@ C:\BLACK\
 ## Atualizações
 
 Você baixa o mod uma vez só. Sempre que você abre, ele procura uma versão nova no GitHub, baixa apenas o que mudou e abre já com os mapas e opções novos. Suas configurações e seus saves continuam. Sem internet, o jogo abre como está.
-
-**Se você tem a v0.1.0, baixe o mod mais uma vez:** aquela versão ainda não sabia se atualizar. Extraia a pasta `zombies` nova por cima da antiga.
 
 Para desligar as atualizações, abra o `black.ini` na pasta `zombies` e deixe `auto_update = 0`.
 
