@@ -1,17 +1,8 @@
 # Black Zombies
 
-A Zombies mode for **BLACK**, on top of the native PC port.
-
 🇧🇷 [Leia em português](#português)
 
-## Before you start
-
-- Windows 10 or 11 and a graphics card with Direct3D 9.
-- **Your own copy of BLACK for the original Xbox (American or European version)**, with its files extracted to a folder. No game files are included here, and the mod does not run without them.
-
-## Which version of BLACK?
-
-Both the American (NTSC-U) and the European (PAL) releases for the original Xbox work. **The American one is recommended**, because it is the most tested. PAL support is new: if you find a problem, please report it and say you use the PAL version. On PAL the mod is always in English.
+A Zombies mode for **BLACK** on Windows. You need your own copy of the game for the original Xbox; everything else is included.
 
 ## How to download and install
 
@@ -69,6 +60,15 @@ To turn updates off, open `black.ini` in the `zombies` folder and set `auto_upda
 - **`black.exe` is missing:** your antivirus may have removed it. Look in its quarantine.
 - **Another problem:** open an [issue](https://github.com/Dash-mods/black-zombies/issues) (this one needs a GitHub account), say what happened and attach the file `black.log` from the `zombies` folder.
 
+## Good to know
+
+- **The PC port is already included.** You don't need to download or build it to play the mod.
+- **Already use the PC port?** Keep both: leave `port` and `zombies` as separate folders beside `game`, and don't copy the mod's files into `port`. Each has its own settings and saves, and any version of the port is fine.
+- **New features of the PC port don't show up here by themselves.** The mod uses its own version of the port, and new features come in a mod update, after testing.
+- **Which version of BLACK?** The American (NTSC-U) and the European (PAL) releases for the original Xbox work. The American one is recommended, because it is the most tested. PAL support is new: if you find a problem, please report it and say you use the PAL version. On PAL the mod is always in English.
+- **No game files are included here**, and the mod does not run without your own copy.
+- **Your PC:** Windows 10 or 11 and a graphics card with Direct3D 9.
+
 ## Credits
 
 - PC port: [Spark198rus/black-pc](https://github.com/Spark198rus/black-pc)
@@ -80,16 +80,7 @@ License: GPL-2.0. The source code is in `black-zombies-demo-source.zip`, on the 
 
 # Português
 
-Modo Zombies para o **BLACK**, rodando no port nativo de PC.
-
-## Antes de começar
-
-- Windows 10 ou 11 e placa de vídeo com Direct3D 9.
-- **Sua própria cópia do BLACK de Xbox original (versão americana ou europeia)**, com os arquivos extraídos em uma pasta. Nenhum arquivo do jogo vem aqui, e o mod não funciona sem eles.
-
-## Qual versão do BLACK?
-
-Funciona com a americana (NTSC-U) e a europeia (PAL) de Xbox original. **A americana é a recomendada**, por ser a mais testada. O suporte à europeia é novo: se achar um problema, avise e diga que usa a versão PAL. Na europeia, o mod fica sempre em inglês.
+Um modo Zombies para o **BLACK** no Windows. Você precisa da sua própria cópia do jogo de Xbox original; todo o resto já vem incluído.
 
 ## Como baixar e instalar
 
@@ -146,6 +137,15 @@ Para desligar as atualizações, abra o `black.ini` na pasta `zombies` e deixe `
 - **Diz que não achou os arquivos do jogo:** confira se `game` e `zombies` estão lado a lado e se o `default.xbe` está direto dentro de `game`, e não em outra pasta dentro dela.
 - **O `black.exe` sumiu:** o antivírus pode ter removido. Procure na quarentena dele.
 - **Outro problema:** abra uma [issue](https://github.com/Dash-mods/black-zombies/issues) (para isso, precisa de conta no GitHub), conte o que aconteceu e anexe o arquivo `black.log`, que fica na pasta `zombies`.
+
+## Bom saber
+
+- **O port de PC já vem incluído.** Você não precisa baixar nem compilar o port para jogar o mod.
+- **Já usa o port de PC?** Fique com os dois: deixe `port` e `zombies` como pastas separadas ao lado de `game`, e não copie os arquivos do mod para dentro de `port`. Cada um tem as próprias configurações e saves, e qualquer versão do port serve.
+- **As novidades do port de PC não aparecem aqui sozinhas.** O mod usa uma versão própria do port, e as novidades chegam em uma atualização do mod, depois de testadas.
+- **Qual versão do BLACK?** Funciona com a americana (NTSC-U) e a europeia (PAL) de Xbox original. A americana é a recomendada, por ser a mais testada. O suporte à europeia é novo: se achar um problema, avise e diga que usa a versão PAL. Na europeia, o mod fica sempre em inglês.
+- **Nenhum arquivo do jogo vem aqui**, e o mod não funciona sem a sua própria cópia.
+- **Seu PC:** Windows 10 ou 11 e placa de vídeo com Direct3D 9.
 
 ## Créditos
 
